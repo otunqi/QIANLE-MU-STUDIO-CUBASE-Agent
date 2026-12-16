@@ -23,6 +23,12 @@ QIANLE-MU-STUDIO-CUBASE-Agent/
 │   ├── 插件库.md              ← 本机插件扫描结果
 │   ├── README-总说明.md       ← 新电脑从零安装 MixAgent + 握手桥 的详细步骤
 │   └── 给AI的第一句话.txt      ← 贴唱混音开工时复制给 AI 的开场白模板
+├── MixAgent/                ← 自研 VST3 监听插件全家桶（Windows 安装包 + 源码 + 守护进程）
+│   ├── installer/MixAgent-Setup-Windows-1.0.0.exe  ← 新电脑双击装这个（挂推子后）
+│   ├── plugin/              ← JUCE VST3 源码（Analyzer/Comms/PluginProcessor…）
+│   ├── daemon/              ← 守护进程 + CLI（Python，纯标准库）
+│   └── README.md            ← MixAgent 详细说明
+├── 工具软件/loopMIDI/       ← loopMIDI.exe（第三方虚拟 MIDI 端口工具，作者 Tobias Erichsen）
 └── 技能库/                   ← 给 AI 助手装的 SKILL（豆包 / 通用 SKILL.md 格式）
     ├── cubase-arrangement/      ← 编曲：写 MIDI、配器、CSS 弦乐用法、前奏案例
     ├── tiechang-mixagent/       ← 贴唱混音：构建关系方法论 + MixAgent 协作铁律
@@ -68,12 +74,14 @@ Mac 用户不用装整套工具也能马上用：`Mac版/` 文件夹（或直接
 
 ### 1. 装 MixAgent（"听"）和握手桥（"写"）
 
-按 `CUBASE-Agent/README-总说明.md` 一步步来，里面写了：
+按 `CUBASE-Agent/README-总说明.md` 一步步来，所需文件都在本仓库里：
 
-- MixAgent 安装（`MixAgent/installer/dist/MixAgent-*.exe`，挂**推子后**）
-- loopMIDI 建端口 `AIBRIDGE_TO_CUBASE` / `AIBRIDGE_FROM_CUBASE`
-- 建桥的 Python 环境、装 Cubase 端 MIDI Remote 驱动
+- MixAgent 安装：双击 `MixAgent/installer/MixAgent-Setup-Windows-1.0.0.exe`，装完重启 Cubase，在 Fx 里搜 `MixAgent`，每条轨都挂一个并放**推子后**
+- loopMIDI：运行 `工具软件/loopMIDI/loopMIDI.exe`，新建两个虚拟端口 `AIBRIDGE_TO_CUBASE` / `AIBRIDGE_FROM_CUBASE`
+- 建桥的 Python 环境（`CUBASE-Agent/CUBASE握手桥/cubase-ai-bridge/`）、装 Cubase 端 MIDI Remote 驱动
 - 设置 `CUBASE_AI_PROJECTS`、验证 `cb.cmd cubase_bridge_status` → `"connected": true`
+
+> loopMIDI 是第三方免费软件（作者 Tobias Erichsen，官网 https://www.tobias-erichsen.de/software/loopmidi.html），本仓库转发只为方便装；MixAgent 为钱乐@沐STUDIO 自研。
 
 ### 2. 装"技能库"给 AI 助手
 

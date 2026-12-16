@@ -1,0 +1,220 @@
+{
+  "instances": {
+    "835ec0ee694345c9aace0edd9fad68d0": {
+      "label": "835ec0ee",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "1.0.0"
+    },
+    "e0b01334408b407aa54f2df51999e0fb": {
+      "label": "e0b01334",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "1.0.0"
+    },
+    "cab1f1cf1a834048b601b06af82d1f6d": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "228667be5f254cb0a450924845b6f79b": {
+      "label": "红尘问道",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "58ddf76ff9054297ac227c5257c496d0": {
+      "label": "伴奏",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "1247494fa10844bb9c11086fb372de48": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "7f0de0bf236d46dfab0a194d13e7e644": {
+      "label": "伴奏",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "b2cb4a345cfa47d2bf76b3c357404ae5": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "9442b8754fe94103b64a21ffc469eda4": {
+      "label": "VERB-Plate",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "e6d549be9ec34436a72206ed88f01b35": {
+      "label": "VERB-Hall",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "a191cda41f2941fbb868bfbd5104e18d": {
+      "label": "WIDE-Micro",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "c344b7c5380b4abcba2092f3726c6f24": {
+      "label": "c344b7c5",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "bbce6ec41f4c48e39d1616ee6875e21d": {
+      "label": "WIDE-Micro",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "28a16a5483c74e47b422656243ba6c17": {
+      "label": "28a16a54",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "4aaa494853c5452a8bb0cbcf8a576ce3": {
+      "label": "WIDE-Micro",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "f3955893bf5740bd8549b7cb56b1512f": {
+      "label": "VERB-Hall",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "845c47bd90364e1c96fcfbdf3f6cc9f8": {
+      "label": "28a16a54",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "7d3f8ad950e648ca8d686a4468f4fc05": {
+      "label": "VERB-Plate",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "18bbe1339d1e49398531a5eebb231377": {
+      "label": "伴奏",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "23c561219df44470be58d97a0deb4ab2": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "b83d1ac13b9247239460e3413de40d48": {
+      "label": "WIDE-Micro",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "72a4b438445345e3b495018fe11b4af4": {
+      "label": "伴奏",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "dc3085a953d14624a83d2e18d8cddd94": {
+      "label": "VERB-Hall",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "4beb35cff68d4d13ae81df8b4aaf7e8d": {
+      "label": "VERB-Plate",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "6ed4a95b8da847228221b9830fb1261e": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "84ae3cdd5ae3488fab414ac86f3eb58a": {
+      "label": "28a16a54",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "6ae285b8d5144299ba666ddd24d8049a": {
+      "label": "WIDE-Micro",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "fafc91c81de94fe4b3e9430401060d76": {
+      "label": "VERB-Hall",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "a7d9ac4f4ed84a0697acc7e2293e0ea4": {
+      "label": "VERB-Plate",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "b927c64bad1541b78609b2aac9b7d547": {
+      "label": "干声",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "a1aa9678f4eb44378a62ac11ddf6c2c0": {
+      "label": "28a16a54",
+      "channels": 2,
+      "sampleRate": 48000.0,
+      "version": "2.0.0"
+    },
+    "1e0488befe8f49d8ac0102ca21db1cef": {
+      "label": "伴奏",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "883723973d3e46abbbeb09d1cb60dfba": {
+      "label": "88372397",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "ec59347372aa462e91112686853ec1b8": {
+      "label": "ec593473",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "9fb35c052c2641e193ee7314f6fb90b9": {
+      "label": "9fb35c05",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    },
+    "8b1d363469504b96925e28db4fd8d6d0": {
+      "label": "8b1d3634",
+      "channels": 2,
+      "sampleRate": 44100.0,
+      "version": "2.0.0"
+    }
+  }
+}
