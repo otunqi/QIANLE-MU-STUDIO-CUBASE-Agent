@@ -10,6 +10,9 @@
 ```
 QIANLE-MU-STUDIO-CUBASE-Agent/
 ├── README.md                ← 你正在看的说明（总入口）
+├── Mac版/                   ← macOS 用户直接可用的包（见下方"Mac 用户"）
+├── dist/
+│   └── QIANLE-MU-STUDIO-Mac版-技能包.zip   ← Mac 版打好的压缩包，发给朋友直接下
 ├── CUBASE-Agent/            ← 主工具包（混音/编曲/握手桥/CLI/学习库）
 │   ├── AI协作规范/           ← 贴唱混音方法论总纲（构建关系）
 │   ├── CUBASE握手桥/         ← cubase-ai-bridge：108 个 cubase_* 工具 + Cubase 端 MIDI Remote 驱动
@@ -41,7 +44,20 @@ QIANLE-MU-STUDIO-CUBASE-Agent/
 
 ---
 
-## 二、新电脑从零到能用
+## 二、Mac 用户（macOS 版）
+
+Mac 用户不用装整套工具也能马上用：`Mac版/` 文件夹（或直接下载 `dist/QIANLE-MU-STUDIO-Mac版-技能包.zip`）里已备好跨平台的部分：
+
+- `技能库/`（4 个 SKILL）、`AI协作规范/`、`混音学习库/`、`给AI的第一句话-Mac版.txt`、`README-Mac使用说明.md`
+- 装技能：把 `技能库/` 里 4 个文件夹放进你所用 AI 软件的技能目录（其他 AI 直接发 `SKILL.md` 给它读）
+- 开工：复制 `给AI的第一句话-Mac版.txt`，把 `<Mac解压路径>` 换成你的实际路径发给 AI
+- 心跳桥的 Python 源码（`CUBASE-Agent/CUBASE握手桥/cubase-ai-bridge/`）是跨平台的，Mac 上用 macOS 自带的"音频 MIDI 设置"建虚拟端口即可，步骤见 `Mac版/README-Mac使用说明.md`
+
+> 注意：`cb.cmd`、`.ps1` 脚本、loopMIDI 和 MixAgent 的 `.exe` 安装包是 Windows 版；MixAgent 的 Mac 版 VST3/安装包需要单独编译，当前包内不含。
+
+---
+
+## 三、新电脑从零到能用（Windows）
 
 ### 0. 环境要求
 
@@ -78,7 +94,7 @@ C:\Users\Administrator\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode
 
 ---
 
-## 三、技能库清单（钱乐@沐STUDIO 定制）
+## 四、技能库清单（钱乐@沐STUDIO 定制）
 
 | 技能 | 什么时候用 | 核心内容 |
 |---|---|---|
@@ -88,7 +104,7 @@ C:\Users\Administrator\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode
 
 ---
 
-## 四、让 AI 持续学习（喂视频 / 文章）
+## 五、让 AI 持续学习（喂视频 / 文章）
 
 ### 混音类
 
@@ -106,7 +122,7 @@ C:\Users\Administrator\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode
 
 ---
 
-## 五、常用命令速查
+## 六、常用命令速查
 
 ```powershell
 # 桥自检
