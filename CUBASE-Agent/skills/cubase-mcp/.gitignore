@@ -1,0 +1,35 @@
+# Local recordings, exports, plugin inventories and saved presets
+/Listen/
+/MIDI/
+/Catalog/
+/Presets/
+/Audio/
+/Mixdown/
+/Auto Saves/
+/Images/
+*.mid
+*.midi
+*.wav
+*.mp3
+*.flac
+*.cpr
+*.mp4
+*.vstpreset
+*.nki
+
+# Builds and local settings
+*.exe
+*.dll
+*.pdb
+*.bak
+*.log
+*.tmp
+.env
+.env.*
+.codex/
+.vs/
+.vscode/
+config.toml
+desktop.ini
+Thumbs.db
+mcp-root.local.txt

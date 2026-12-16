@@ -1,0 +1,9 @@
+﻿
+Status FriendlyName                                InstanceId                                   
+------ ------------                                ----------                                   
+OK     teVirtualMIDI - Virtual MIDI Driver x64 (2) SWD\MIDISRV\MIDIU_KSA_2231017408357686856_002
+OK     teVirtualMIDI - Virtual MIDI Driver x64     SWD\MIDISRV\MIDIU_KSA_2231017408357686856    
+OK     teVirtualMIDI - Virtual MIDI Driver x64     ROOT\MEDIA\0007                              
+
+
+

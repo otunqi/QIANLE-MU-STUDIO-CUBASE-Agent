@@ -1,0 +1,6 @@
+* text=auto
+*.cs text=auto eol=crlf
+*.ps1 text=auto eol=crlf
+*.js text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf

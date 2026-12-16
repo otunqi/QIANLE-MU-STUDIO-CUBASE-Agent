@@ -1,0 +1,787 @@
+{
+ "bars": 79,
+ "bar_seconds": 2.667,
+ "rows": [
+  {
+   "bar": 1,
+   "vocal": -119.5,
+   "backing": -28.746764602629902,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 2,
+   "vocal": -119.5,
+   "backing": -22.69609310777534,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 3,
+   "vocal": -119.5,
+   "backing": -23.759599572812604,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 4,
+   "vocal": -119.5,
+   "backing": -21.00744400774466,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 5,
+   "vocal": -119.5,
+   "backing": -23.208257222365823,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 6,
+   "vocal": -119.5,
+   "backing": -22.227400755667013,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 7,
+   "vocal": -119.5,
+   "backing": -21.581320919203257,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 8,
+   "vocal": -119.5,
+   "backing": -23.087495258912668,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 9,
+   "vocal": -119.5,
+   "backing": -21.918424171986658,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 10,
+   "vocal": -73.0181861823623,
+   "backing": -20.18270214901734,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 11,
+   "vocal": -66.98807156313494,
+   "backing": -21.212400552067173,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 12,
+   "vocal": -21.43797168323659,
+   "backing": -23.91632059159482,
+   "delta": 2.478348908358228,
+   "active": true
+  },
+  {
+   "bar": 13,
+   "vocal": -19.81291309891352,
+   "backing": -23.29104800957012,
+   "delta": 3.4781349106565997,
+   "active": true
+  },
+  {
+   "bar": 14,
+   "vocal": -19.14014244220826,
+   "backing": -23.74679253994935,
+   "delta": 4.606650097741092,
+   "active": true
+  },
+  {
+   "bar": 15,
+   "vocal": -24.127093620694783,
+   "backing": -23.63802668056854,
+   "delta": -0.48906694012624286,
+   "active": true
+  },
+  {
+   "bar": 16,
+   "vocal": -23.378702017419826,
+   "backing": -24.091963646973824,
+   "delta": 0.7132616295539975,
+   "active": true
+  },
+  {
+   "bar": 17,
+   "vocal": -19.602532886647964,
+   "backing": -23.75892814965138,
+   "delta": 4.156395263003414,
+   "active": true
+  },
+  {
+   "bar": 18,
+   "vocal": -24.854354189531794,
+   "backing": -24.13282059285207,
+   "delta": -0.7215335966797234,
+   "active": true
+  },
+  {
+   "bar": 19,
+   "vocal": -23.445553065485296,
+   "backing": -23.234902224593625,
+   "delta": -0.2106508408916703,
+   "active": true
+  },
+  {
+   "bar": 20,
+   "vocal": -19.053622843320184,
+   "backing": -23.15835874081724,
+   "delta": 4.104735897497054,
+   "active": true
+  },
+  {
+   "bar": 21,
+   "vocal": -19.445897356659785,
+   "backing": -24.06317887270764,
+   "delta": 4.6172815160478535,
+   "active": true
+  },
+  {
+   "bar": 22,
+   "vocal": -20.235926258967602,
+   "backing": -24.082876204995433,
+   "delta": 3.8469499460278307,
+   "active": true
+  },
+  {
+   "bar": 23,
+   "vocal": -21.237058009556385,
+   "backing": -23.9962915304715,
+   "delta": 2.7592335209151138,
+   "active": true
+  },
+  {
+   "bar": 24,
+   "vocal": -28.455740725604315,
+   "backing": -24.349494176678185,
+   "delta": -4.10624654892613,
+   "active": true
+  },
+  {
+   "bar": 25,
+   "vocal": -18.44110924222708,
+   "backing": -23.51436910521438,
+   "delta": 5.073259862987303,
+   "active": true
+  },
+  {
+   "bar": 26,
+   "vocal": -24.4441918651973,
+   "backing": -23.924404670792434,
+   "delta": -0.5197871944048664,
+   "active": true
+  },
+  {
+   "bar": 27,
+   "vocal": -26.45647220587578,
+   "backing": -23.074222782382073,
+   "delta": -3.3822494234937075,
+   "active": true
+  },
+  {
+   "bar": 28,
+   "vocal": -21.362677046067795,
+   "backing": -25.009321475383253,
+   "delta": 3.646644429315458,
+   "active": true
+  },
+  {
+   "bar": 29,
+   "vocal": -19.584015198095877,
+   "backing": -26.59737399514556,
+   "delta": 7.013358797049683,
+   "active": true
+  },
+  {
+   "bar": 30,
+   "vocal": -19.75800816478025,
+   "backing": -23.658734109074196,
+   "delta": 3.9007259442939457,
+   "active": true
+  },
+  {
+   "bar": 31,
+   "vocal": -21.074178008166985,
+   "backing": -23.167775513846145,
+   "delta": 2.09359750567916,
+   "active": true
+  },
+  {
+   "bar": 32,
+   "vocal": -21.578992041376328,
+   "backing": -23.278050413466964,
+   "delta": 1.6990583720906365,
+   "active": true
+  },
+  {
+   "bar": 33,
+   "vocal": -30.75281364539875,
+   "backing": -23.886904502656293,
+   "delta": -6.865909142742456,
+   "active": true
+  },
+  {
+   "bar": 34,
+   "vocal": -19.884029223091822,
+   "backing": -23.93311319673156,
+   "delta": 4.049083973639739,
+   "active": true
+  },
+  {
+   "bar": 35,
+   "vocal": -26.17748173322098,
+   "backing": -24.194589916134714,
+   "delta": -1.9828918170862657,
+   "active": true
+  },
+  {
+   "bar": 36,
+   "vocal": -29.58304488808536,
+   "backing": -23.15070151008282,
+   "delta": -6.4323433780025425,
+   "active": true
+  },
+  {
+   "bar": 37,
+   "vocal": -18.329700179197616,
+   "backing": -22.794006830286563,
+   "delta": 4.464306651088947,
+   "active": true
+  },
+  {
+   "bar": 38,
+   "vocal": -25.035461214956783,
+   "backing": -23.55262784915715,
+   "delta": -1.4828333657996318,
+   "active": true
+  },
+  {
+   "bar": 39,
+   "vocal": -28.6977067395546,
+   "backing": -22.911045834393846,
+   "delta": -5.786660905160755,
+   "active": true
+  },
+  {
+   "bar": 40,
+   "vocal": -40.76718304021078,
+   "backing": -25.70133954440846,
+   "delta": -15.065843495802323,
+   "active": true
+  },
+  {
+   "bar": 41,
+   "vocal": -119.5,
+   "backing": -24.557307844251458,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 42,
+   "vocal": -119.5,
+   "backing": -22.947712741300954,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 43,
+   "vocal": -119.5,
+   "backing": -23.25111800677215,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 44,
+   "vocal": -119.5,
+   "backing": -22.454620487659824,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 45,
+   "vocal": -119.5,
+   "backing": -23.662940072678175,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 46,
+   "vocal": -119.5,
+   "backing": -22.04529028978635,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 47,
+   "vocal": -119.5,
+   "backing": -22.6050554254482,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 48,
+   "vocal": -119.5,
+   "backing": -21.055452517344975,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 49,
+   "vocal": -119.5,
+   "backing": -21.4489515307898,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 50,
+   "vocal": -119.5,
+   "backing": -21.806567985611704,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 51,
+   "vocal": -52.019304741188925,
+   "backing": -21.310041741564596,
+   "delta": null,
+   "active": false
+  },
+  {
+   "bar": 52,
+   "vocal": -20.60422137927904,
+   "backing": -23.076433227998706,
+   "delta": 2.4722118487196667,
+   "active": true
+  },
+  {
+   "bar": 53,
+   "vocal": -21.281406954835113,
+   "backing": -23.510362772707673,
+   "delta": 2.22895581787256,
+   "active": true
+  },
+  {
+   "bar": 54,
+   "vocal": -21.379947779965825,
+   "backing": -23.980348138708926,
+   "delta": 2.6004003587431015,
+   "active": true
+  },
+  {
+   "bar": 55,
+   "vocal": -28.27266822282145,
+   "backing": -23.25991143710399,
+   "delta": -5.01275678571746,
+   "active": true
+  },
+  {
+   "bar": 56,
+   "vocal": -22.045359220451807,
+   "backing": -24.453160179489913,
+   "delta": 2.4078009590381058,
+   "active": true
+  },
+  {
+   "bar": 57,
+   "vocal": -24.223169927910305,
+   "backing": -23.615132059335963,
+   "delta": -0.6080378685743426,
+   "active": true
+  },
+  {
+   "bar": 58,
+   "vocal": -26.57116437912618,
+   "backing": -23.845822320891926,
+   "delta": -2.7253420582342542,
+   "active": true
+  },
+  {
+   "bar": 59,
+   "vocal": -30.62956329761112,
+   "backing": -23.25030568055071,
+   "delta": -7.379257617060411,
+   "active": true
+  },
+  {
+   "bar": 60,
+   "vocal": -20.94163019461548,
+   "backing": -23.58937945879465,
+   "delta": 2.6477492641791684,
+   "active": true
+  },
+  {
+   "bar": 61,
+   "vocal": -20.816777929855498,
+   "backing": -23.831311287041434,
+   "delta": 3.014533357185936,
+   "active": true
+  },
+  {
+   "bar": 62,
+   "vocal": -21.979674430178868,
+   "backing": -23.985276819230126,
+   "delta": 2.0056023890512584,
+   "active": true
+  },
+  {
+   "bar": 63,
+   "vocal": -26.59588282290955,
+   "backing": -23.907406540491568,
+   "delta": -2.6884762824179838,
+   "active": true
+  },
+  {
+   "bar": 64,
+   "vocal": -21.909058292546696,
+   "backing": -24.386596860176184,
+   "delta": 2.4775385676294874,
+   "active": true
+  },
+  {
+   "bar": 65,
+   "vocal": -21.134137640027006,
+   "backing": -22.961759022042642,
+   "delta": 1.8276213820156357,
+   "active": true
+  },
+  {
+   "bar": 66,
+   "vocal": -27.053165658564588,
+   "backing": -24.29183165551218,
+   "delta": -2.761334003052408,
+   "active": true
+  },
+  {
+   "bar": 67,
+   "vocal": -29.66178042830523,
+   "backing": -23.19322105435892,
+   "delta": -6.468559373946313,
+   "active": true
+  },
+  {
+   "bar": 68,
+   "vocal": -18.435026380119254,
+   "backing": -26.845201311506386,
+   "delta": 8.410174931387132,
+   "active": true
+  },
+  {
+   "bar": 69,
+   "vocal": -20.919279961628597,
+   "backing": -25.083933201433886,
+   "delta": 4.16465323980529,
+   "active": true
+  },
+  {
+   "bar": 70,
+   "vocal": -20.500205691850823,
+   "backing": -23.835890996512564,
+   "delta": 3.335685304661741,
+   "active": true
+  },
+  {
+   "bar": 71,
+   "vocal": -19.896574060079786,
+   "backing": -23.323136153674916,
+   "delta": 3.4265620935951304,
+   "active": true
+  },
+  {
+   "bar": 72,
+   "vocal": -25.600810273832664,
+   "backing": -23.791243587910103,
+   "delta": -1.8095666859225616,
+   "active": true
+  },
+  {
+   "bar": 73,
+   "vocal": -24.683156805377777,
+   "backing": -24.00577419024203,
+   "delta": -0.6773826151357483,
+   "active": true
+  },
+  {
+   "bar": 74,
+   "vocal": -24.328218501089783,
+   "backing": -23.308161101010576,
+   "delta": -1.0200574000792066,
+   "active": true
+  },
+  {
+   "bar": 75,
+   "vocal": -27.604452034786192,
+   "backing": -24.3927724027774,
+   "delta": -3.211679632008792,
+   "active": true
+  },
+  {
+   "bar": 76,
+   "vocal": -25.316238380894454,
+   "backing": -22.937285532593528,
+   "delta": -2.3789528483009263,
+   "active": true
+  },
+  {
+   "bar": 77,
+   "vocal": -23.31750961774749,
+   "backing": -22.973835808407458,
+   "delta": -0.3436738093400322,
+   "active": true
+  },
+  {
+   "bar": 78,
+   "vocal": -27.823288203063978,
+   "backing": -24.270362320286406,
+   "delta": -3.552925882777572,
+   "active": true
+  },
+  {
+   "bar": 79,
+   "vocal": -30.109158965706214,
+   "backing": -22.214070535829862,
+   "delta": -7.895088429876353,
+   "active": true
+  }
+ ],
+ "groups": [
+  {
+   "from": 9,
+   "to": 12,
+   "vocal": -21.4,
+   "backing": -23.9,
+   "delta": 2.5,
+   "correction": -2.5,
+   "tag": "压"
+  },
+  {
+   "from": 13,
+   "to": 16,
+   "vocal": -21.6,
+   "backing": -23.7,
+   "delta": 2.1,
+   "correction": -2.1,
+   "tag": "压"
+  },
+  {
+   "from": 17,
+   "to": 20,
+   "vocal": -21.7,
+   "backing": -23.6,
+   "delta": 1.8,
+   "correction": -1.8,
+   "tag": "压"
+  },
+  {
+   "from": 21,
+   "to": 24,
+   "vocal": -22.3,
+   "backing": -24.1,
+   "delta": 1.8,
+   "correction": -1.8,
+   "tag": "压"
+  },
+  {
+   "from": 25,
+   "to": 28,
+   "vocal": -22.7,
+   "backing": -23.9,
+   "delta": 1.2,
+   "correction": -1.2,
+   "tag": "压"
+  },
+  {
+   "from": 29,
+   "to": 32,
+   "vocal": -20.5,
+   "backing": -24.2,
+   "delta": 3.7,
+   "correction": -2.5,
+   "tag": "压"
+  },
+  {
+   "from": 33,
+   "to": 36,
+   "vocal": -26.6,
+   "backing": -23.8,
+   "delta": -2.8,
+   "correction": 2.5,
+   "tag": "提"
+  },
+  {
+   "from": 37,
+   "to": 40,
+   "vocal": -28.2,
+   "backing": -23.7,
+   "delta": -4.5,
+   "correction": 2.5,
+   "tag": "提"
+  },
+  {
+   "from": 49,
+   "to": 52,
+   "vocal": -20.6,
+   "backing": -23.1,
+   "delta": 2.5,
+   "correction": -2.5,
+   "tag": "压"
+  },
+  {
+   "from": 53,
+   "to": 56,
+   "vocal": -23.2,
+   "backing": -23.8,
+   "delta": 0.6,
+   "correction": -0.6,
+   "tag": "—"
+  },
+  {
+   "from": 57,
+   "to": 60,
+   "vocal": -25.6,
+   "backing": -23.6,
+   "delta": -2.0,
+   "correction": 2.0,
+   "tag": "提"
+  },
+  {
+   "from": 61,
+   "to": 64,
+   "vocal": -22.8,
+   "backing": -24.0,
+   "delta": 1.2,
+   "correction": -1.2,
+   "tag": "压"
+  },
+  {
+   "from": 65,
+   "to": 68,
+   "vocal": -24.1,
+   "backing": -24.3,
+   "delta": 0.3,
+   "correction": -0.3,
+   "tag": "—"
+  },
+  {
+   "from": 69,
+   "to": 72,
+   "vocal": -21.7,
+   "backing": -24.0,
+   "delta": 2.3,
+   "correction": -2.3,
+   "tag": "压"
+  },
+  {
+   "from": 73,
+   "to": 76,
+   "vocal": -25.5,
+   "backing": -23.7,
+   "delta": -1.8,
+   "correction": 1.8,
+   "tag": "提"
+  },
+  {
+   "from": 77,
+   "to": 79,
+   "vocal": -27.1,
+   "backing": -23.2,
+   "delta": -3.9,
+   "correction": 2.5,
+   "tag": "提"
+  }
+ ],
+ "points": [
+  {
+   "bar": 9,
+   "gain_db": -2.5,
+   "note": "压"
+  },
+  {
+   "bar": 13,
+   "gain_db": -2.1,
+   "note": "压"
+  },
+  {
+   "bar": 17,
+   "gain_db": -1.8,
+   "note": "压"
+  },
+  {
+   "bar": 21,
+   "gain_db": -1.8,
+   "note": "压"
+  },
+  {
+   "bar": 25,
+   "gain_db": -1.2,
+   "note": "压"
+  },
+  {
+   "bar": 29,
+   "gain_db": -2.5,
+   "note": "压"
+  },
+  {
+   "bar": 33,
+   "gain_db": 2.5,
+   "note": "提"
+  },
+  {
+   "bar": 37,
+   "gain_db": 2.5,
+   "note": "提"
+  },
+  {
+   "bar": 49,
+   "gain_db": -2.5,
+   "note": "压"
+  },
+  {
+   "bar": 53,
+   "gain_db": -0.6,
+   "note": "—"
+  },
+  {
+   "bar": 57,
+   "gain_db": 2.0,
+   "note": "提"
+  },
+  {
+   "bar": 61,
+   "gain_db": -1.2,
+   "note": "压"
+  },
+  {
+   "bar": 65,
+   "gain_db": -0.3,
+   "note": "—"
+  },
+  {
+   "bar": 69,
+   "gain_db": -2.3,
+   "note": "压"
+  },
+  {
+   "bar": 73,
+   "gain_db": 1.8,
+   "note": "提"
+  },
+  {
+   "bar": 77,
+   "gain_db": 2.5,
+   "note": "提"
+  }
+ ]
+}

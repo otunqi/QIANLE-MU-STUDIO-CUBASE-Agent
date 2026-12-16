@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cubase 16 MCP"
+  short_description: "在本机 Cubase 16 选音色、写拟真 MIDI、精混试听并核对总谱分谱"
+  default_prompt: "使用 $cubase16-mcp 检查当前 Cubase 工程的选中轨、实际音源和插入效果，先不改动工程。"

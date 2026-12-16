@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PortSetup>
+   <list name="PortDescriptors" type="list">
+      <item>
+         <string name="ID" value="O|Generic Low Latency ASIO Driver| - 1"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Generic Low Latency ASIO Driver| - 2"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 1"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 2"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 3"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 4"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 5"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 6"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 7"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left surround"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 8"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right surround"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 9"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="mono"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Apogee USB ASIO Driver|Playback 10"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="mono"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Analog IN 1"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Analog IN 2"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 1"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 2"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 3"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 4"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 5"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right surround"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 6"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 7"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="mono"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Apogee USB ASIO Driver|Optical IN 8"/>
+         <string name="Type" value="audio"/>
+         <string name="Subtype" value="system"/>
+         <string name="Role" value="mono"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|StudioRack"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|SG Device I/O"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|StudioRack"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+         <int name="Hidden" value="1"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|SG Device I/O"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+         <int name="Hidden" value="1"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|Novation Impulse"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|Novation Impulse"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|MIDIIN2 (Novation Impulse)"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Steinberg built-in ASIO Driver|Speakers (WDM2VST Driver) 1"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Steinberg built-in ASIO Driver|Speakers (WDM2VST Driver) 2"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Steinberg built-in ASIO Driver|Mix (WDM2VST Driver) 1"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Steinberg built-in ASIO Driver|Mix (WDM2VST Driver) 2"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|SMK25"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|MIDIOUT2 (SMK25)"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|MIDIOUT3 (SMK25)"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|SMK25"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|MIDIIN2 (SMK25)"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|MIDIIN3 (SMK25)"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|DSD &times;&ordf;&Aacute;&euml;&AElig;&divide; (DoP/Native)|Null 1"/>
+         <string name="Role" value="left"/>
+      </item>
+      <item>
+         <string name="ID" value="O|DSD &times;&ordf;&Aacute;&euml;&AElig;&divide; (DoP/Native)|Null 2"/>
+         <string name="Role" value="right"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|loopMIDI Port"/>
+         <int name="Hidden" value="1"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|loopMIDI Port"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|loopMIDI Port 1"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|loopMIDI Port 1"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|AJAZZ"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|AJAZZ"/>
+         <int name="Hidden" value="1"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|TouchOSC Bridge"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|TouchOSC Bridge"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|X8"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|X8"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|Plugindex"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|Plugindex"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|AIBRIDGE_TO_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|AIBRIDGE_FROM_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|MACKIE_TO_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|MACKIE_FROM_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|AI_INPUT"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|NeoCP to Cubase"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|NeoCP from Cubase"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="O|Windows MIDI|NeoCP Notes"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|AIBRIDGE_TO_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|AIBRIDGE_FROM_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|MACKIE_TO_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|MACKIE_FROM_CUBASE"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|AI_INPUT"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|NeoCP to Cubase"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|NeoCP from Cubase"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+      <item>
+         <string name="ID" value="I|Windows MIDI|NeoCP Notes"/>
+         <string name="Type" value="midi"/>
+         <string name="Subtype" value="system"/>
+      </item>
+   </list>
+   <list name="Mappings" type="list">
+      <item>
+         <string name="SourceID" value="I|Apogee USB ASIO Driver|Analog 1" wide="true"/>
+         <string name="DestID" value="I|Apogee USB ASIO Driver|Analog IN 1" wide="true"/>
+      </item>
+      <item>
+         <string name="SourceID" value="I|Apogee USB ASIO Driver|Analog 2" wide="true"/>
+         <string name="DestID" value="I|Apogee USB ASIO Driver|Analog IN 2" wide="true"/>
+      </item>
+   </list>
+</PortSetup>
